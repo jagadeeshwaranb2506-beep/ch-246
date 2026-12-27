@@ -1,0 +1,8 @@
+Create an empty GitHub repo named CodeAlpha_FAQChatbot, then run in this folder:
+
+git init
+git add .
+git commit -m "Add FAQ chatbot"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/CodeAlpha_FAQChatbot.git
+git push -u origin main
